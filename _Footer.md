@@ -1,1 +1,1 @@
-Copyright 2021 NCX Programming. NCX-Core-Lite is licensed under the GNU General Public License v3.
+Copyright 2021 NCX Programming. NCX-Core-Lite is licensed under the GNU General Public License v3. You can view the license [here.](https://github.com/NCX-Programming/NCX-Core-Lite/blob/main/LICENSE)
